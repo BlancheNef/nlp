@@ -8,4 +8,13 @@ dependencies = [
     "matplotlib>=3.11.2",
     "numpy>=2.5.3",
     "scikit-learn>=1.9.1",
+    "torch>=2.15.0",
 ]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
