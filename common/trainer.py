@@ -141,7 +141,7 @@ class RnnlmTrainer:
                 params, grads = remove_duplicate(model.params, model.grads)  # 将共享权重合并为一个
                 if max_grad is not None:
                     clip_grads(grads, max_grad)
-                optimizer.update(model.params, model.grads)
+                optimizer.update(params, grads)
                 total_loss += loss 
                 loss_count += 1
 
